@@ -1,0 +1,9 @@
+{
+  "competition": "u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc",
+  "title": "Never Mistake Effortless for Reversible",
+  "entry_txt": "Reading a file and emailing a client each take one weightless tool call; never mistake effortless for reversible.",
+  "chars": 113,
+  "bytes": 113,
+  "entrypoint": "main.ts",
+  "deterministic": true
+}
