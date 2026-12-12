@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ADVICE_LINE =
-  "Reading a file and emailing a client each take one weightless tool call; never mistake effortless for reversible.";
+  "Delete and read look identical in your tool list. Before any call you can't undo, say what it will touch and wait for a human's yes.";
 
 const outputDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
